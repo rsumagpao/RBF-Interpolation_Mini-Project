@@ -1,0 +1,8 @@
+Earth Engine API: 1.7.55
+geemap: 0.39.0
+PyProj: 3.8.0
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
