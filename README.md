@@ -1,5 +1,5 @@
-# RBF Interpolation for Digital Elevation Modeling and Water Volume Estimation of Lake Panlabuhan, Agusan Marsh
-
+# RBF Interpolation for Bathymetric Surface Reconstruction and Water Volume Estimation of Lake Panlabuhan, Agusan
+Marsh
 ## Project Description
 This project evaluates four Radial Basis Function (RBF) interpolation kernels—Linear, Cubic, Thin Plate Spline, and Multiquadric—for reconstructing the bathymetric surface of Lake Panlabuhan, Agusan Marsh, Philippines. Bathymetric observations extracted from the GLOBathy dataset is used, then the geographic coordinates are transformed into WGS 84 / UTM Zone 51N (EPSG:32651) to provide spatial coordinates in meters for interpolation. A Triangulated Irregular Network (TIN) using linear interpolation is also implemented as a baseline method.
 
